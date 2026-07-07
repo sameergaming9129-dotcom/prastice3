@@ -1,0 +1,210 @@
+*{
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box;
+}
+body{
+    background-color: #ff97d0;
+    font-family: "Arial", sans-serif;
+}
+.login-card{
+width: 500px;
+background-color: #fff;
+/* height: 770px; */
+margin-bottom: 250px;
+padding: 20px;
+margin: auto;
+margin-top: 10px;
+border-radius: 10px;
+box-shadow: 4px 7px 9px 12px rgba(221, 36, 131, 0.8)
+
+}
+.login-icon{
+display: flex;
+justify-content: center;
+align-items: center;
+text-align: center;
+/* padding: 15px; */
+border: 3px solid #cb2957 ;
+border-radius: 50%;
+width: 70px;
+height: 70px;
+margin: 20px auto;
+background-color: #f5788b;
+font-size: 25px;
+}
+.circle{
+border: 8px solid #dddddd; 
+width: 100px;
+height: 100px;
+border-radius: 50%;
+display: flex;
+align-items: center;
+margin: auto;
+background-color: #dddddd;
+}
+.card-title{
+display: flex;
+justify-content: center;
+margin-top: 10px;
+text-align: center;
+letter-spacing: 1.5px;
+word-spacing: 3px;
+line-height: 2rem;
+}
+.card-subtitle{
+display:flex;
+justify-content: center;
+align-items: center;
+margin-top: 10px;
+padding: 5px;
+font-weight: 500;
+letter-spacing: 1.3px;
+color:  #7c7452;
+
+}
+.login-form{
+margin-top: 10px;
+margin-bottom: 10px;
+padding: 12px 24px;
+}
+.input-group{
+margin-bottom: 15px;
+/* display: flex;
+text-align: center; */
+padding: 5px;
+}
+label{
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+    line-height: 1.1vh;
+    margin-bottom: 16px;
+}
+input{
+    width: 400px;
+    padding: 12px;
+    
+    /* display: flex; */
+}
+input::placeholder{
+font-size: 14px;
+font-style: italic;
+font-weight: bold;
+opacity: 0.7;            
+}
+.remember-forgot {
+    display: flex;                 /* Dono items ko ek line mein layega */
+    justify-content: space-between;/* Remember Me ko bilkul LEFT aur Forgot ko bilkul RIGHT karega */
+    align-items: center;  
+    text-align: center;         /* Dono ko vertically ek line mein seedha rakhega */
+    margin: 15px 0;                /* Upar aur niche se thoda gap dene ke liye */
+    width: 100%;                   /* Poori width cover karne ke liye */
+}
+
+
+/* Sirf checkbox ke liye width auto aur gap set karne ke liye */
+.remember-me {
+    display: flex;
+    align-items: center;
+    gap: 8px;                      /* Checkbox aur "Remember Me" text ke beech perfect gap */
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.remember-me input[type="checkbox"] {
+    width: auto;                   /* 400px ki width hatakar iska standard size wapas laane ke liye */
+    cursor: pointer;
+}
+
+/* Forgot Password link ki styling (Optional) */
+.remember-forgot a {
+    color: #cb2957;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.remember-forgot a:hover {
+    text-decoration: underline;    /* Hover karne par line aayegi */
+}
+
+button{
+    width: 100%;
+    padding: 13px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: auto;
+}
+.login-btn{
+    font-size: 20px;
+    font-weight: 450;
+    border: none;
+    background: linear-gradient(90deg, #ffc1ff 0.000%, #ffa2ea 16.667%, #ff81a7 33.333%, #fd615e 50.000%, #e64219 66.667%, #cb2600 83.333%, #ad0e00 100.000%);
+    /* background-color: antiquewhite; */
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+}
+.login-btn:hover{
+    background-color:  green;
+}
+/* OR Divider Container Setup */
+.divider {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    margin: 25px 0;
+    width: 100%;
+}
+.divider::before,
+.divider::after{
+    content: "";
+    flex: 1;
+    border-bottom: 2px solid #dddddd;
+}
+.divider span{
+    padding: 0 15px;
+    color: #7c7452;
+    font-size: 14px; font-weight: bold;
+    text-transform: uppercase;
+}
+.social-login{
+    margin-bottom: 12px;
+}
+.social-icons{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    font-size: 25px;
+
+}
+li{
+    border: 2px solid #dddddd;
+    width: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 12px;
+    padding: 8px;    
+}
+.login-footer{
+    display: flex;
+    justify-content: center;
+    font-weight: 550;
+    letter-spacing: 0.7;
+    line-height: 1rem;
+}
+
+.message{
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    color:#cb2957
+    
+}   
